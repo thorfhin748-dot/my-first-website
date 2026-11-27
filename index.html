@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOIRÉ — Niche Fragrances &amp; Scent Discovery</title>
+<meta name="description" content="NOIRÉ is a modern fragrance house for personal expression through scent. Discover Sable, Velvet Dusk, Still Noir and Golden Hour.">
+<meta property="og:title" content="NOIRÉ — Leave a trace. Never a noise.">
+<meta property="og:description" content="Fragrances crafted to become part of your story.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0D'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23C5A77D' font-family='serif'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announce" id="announce"><p>Discover your next signature scent.</p><button aria-label="Close announcement" id="announceClose">×</button></div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="NOIRÉ home">NOIRÉ</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#fragrances">Fragrances</a><a href="#discover">Discover</a><a href="#journal">Journal</a><a href="#story">Our Story</a>
+  </nav>
+  <div class="icons">
+    <button aria-label="Search" id="searchBtn">⌕</button>
+    <button aria-label="Open wishlist" id="wishBtn">♡<sup id="wishCount">0</sup></button>
+    <button aria-label="Open bag" id="bagBtn">Bag<sup id="bagCount">0</sup></button>
+    <button aria-label="Menu" id="burger" class="burger" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Niche fragrance house</p>
+    <h1>Some things are remembered.<br><em>Others are smelled.</em></h1>
+    <p class="lead">Explore fragrances crafted to become part of your story.</p>
+    <div class="btns"><a class="btn" href="#fragrances">Discover the collection</a><a class="btn ghost" href="#discover">Find your scent</a></div>
+  </div>
+  <div class="hero-art" id="heroArt" role="img" aria-label="A dark glass NOIRÉ perfume bottle with amber liquid against architectural shadow"></div>
+</section>
+
+<section id="fragrances" class="sec reveal">
+  <header class="sec-head"><p class="eyebrow">The collection</p><h2>Four fragrances. Four presences.</h2></header>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="discover" class="sec alt reveal">
+  <header class="sec-head"><p class="eyebrow">Discovery</p><h2>Find the scent that feels like you.</h2></header>
+  <div class="chips" id="chips" role="group" aria-label="Filter by mood"></div>
+  <div class="grid" id="moodGrid" aria-live="polite"></div>
+</section>
+
+<section id="story" class="sec story reveal">
+  <div class="story-art" id="storyArt" role="img" aria-label="Amber glass bottle on dark stone"></div>
+  <div>
+    <p class="eyebrow">Our story</p>
+    <h2>Fragrance is the art of being remembered.</h2>
+    <p>NOIRÉ began with a simple idea: a scent can hold a place, a person, a season. Each fragrance starts from a memory or a mood and is composed to be worn quietly, close to the skin.</p>
+    <p>We make a small collection and revisit it with care. No noise, no spectacle. Only something you will recognise as yours.</p>
+  </div>
+</section>
+
+<section class="sec reveal">
+  <header class="sec-head"><p class="eyebrow">Notes</p><h2>Read the air.</h2></header>
+  <div class="notes">
+    <ul id="noteList"></ul>
+    <div class="note-view" aria-live="polite"><h3 id="noteName"></h3><p id="noteText"></p></div>
+  </div>
+</section>
+
+<section class="campaign" id="campaign">
+  <div class="campaign-art" id="campArt" role="img" aria-label="SABLE bottle lit with a golden edge"></div>
+  <div class="campaign-copy reveal"><p class="eyebrow">Signature · SABLE</p><h2>Darkness, with a golden edge.</h2><p>Warm amber, textured woods, and a quiet trace of spice.</p><button class="btn" data-open="sable">Explore SABLE</button></div>
+</section>
+
+<section id="journal" class="sec reveal">
+  <header class="sec-head"><p class="eyebrow">Journal</p><h2>Notes on scent.</h2></header>
+  <div class="journal" id="journalGrid"></div>
+</section>
+
+<section class="sec alt news reveal">
+  <h2>Stay close to the scent.</h2>
+  <p>Receive fragrance stories, new releases, and notes from the NOIRÉ world.</p>
+  <form id="newsForm" novalidate>
+    <label class="sr" for="email">Email address</label>
+    <input id="email" type="email" placeholder="Your email address" autocomplete="email">
+    <button class="btn" type="submit">Subscribe</button>
+  </form>
+  <p id="newsMsg" role="status"></p>
+</section>
+</main>
+
+<footer>
+  <div><a href="#top" class="logo">NOIRÉ</a><p>A modern fragrance house for personal expression through scent. Leave a trace. Never a noise.</p></div>
+  <nav aria-label="Footer"><a href="#fragrances">Fragrances</a><a href="#story">Our Story</a><a href="#journal">Journal</a><a href="mailto:hello@noire.example">Contact</a></nav>
+  <nav aria-label="Legal"><a href="https://instagram.com" rel="noopener">Instagram</a><a href="#top" data-note="Privacy Policy">Privacy Policy</a><a href="#top" data-note="Terms">Terms</a></nav>
+  <small>© 2026 NOIRÉ. Your presence, bottled. Demo project, not a real store.</small>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Panel" hidden>
+  <header><h3 id="drawerTitle">Bag</h3><button aria-label="Close panel" data-close>×</button></header>
+  <div id="drawerBody"></div>
+</aside>
+<div class="search" id="search" hidden>
+  <button aria-label="Close search" data-close class="x">×</button>
+  <label class="sr" for="q">Search fragrances</label>
+  <input id="q" type="search" placeholder="Search by name or note — try “rose”">
+  <div id="results"></div>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden><div class="modal-in" id="modalIn"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<button class="top" id="top-btn" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
